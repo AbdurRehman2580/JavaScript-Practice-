@@ -127,27 +127,27 @@
 
 // 6)
 
-var subject1 = "English"
-var subject2 = "Urdu"
-var subject3 = "Math"
+// var subject1 = "English"
+// var subject2 = "Urdu"
+// var subject3 = "Math"
 
 
 
-var a = 100;
+// var a = 100;
 
-var num1 = 54;
-var num2 = 54;
-var num3 = 48;
+// var num1 = 54;
+// var num2 = 54;
+// var num3 = 48;
 
-var x = "54% ";
-var y = "54% ";
-var z = "48% ";
+// var x = "54% ";
+// var y = "54% ";
+// var z = "48% ";
 
 
-console.log(subject1, a , num1 , x);
-console.log(subject2, a , num2 , y);
-console.log(subject3, a , num3 , z);
+// console.log(subject1, a , num1 , x);
+// console.log(subject2, a , num2 , y);
+// console.log(subject3, a , num3 , z);
 
-console.log(a , num1+num2+num3 , x+y+z);
+// console.log(a , num1+num2+num3 , x+y+z);
 
 
